@@ -1,0 +1,4 @@
+About this project:
+- Ten: git-basic-practice
+- Muc dich: Luyen tap Working Directory -> Staging -> Repository -> Remote.
+- Tac gia: Student.
