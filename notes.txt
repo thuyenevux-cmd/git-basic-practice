@@ -1,0 +1,4 @@
+Ghi chu ca nhan:
+- Hoc Git co ban: working directory, staging, repository.
+- File nay tam thoi chua commit (de demo untracked).
+- Update o commit thu 4: da them notes.txt + style.css vao repo.
